@@ -1,6 +1,7 @@
 .header-content {
   display: flex;
   justify-content: space-between;
+  font: var(--text-md);
 }
 
 header {
@@ -10,16 +11,10 @@ header {
 #profile {
   display: flex;
   gap: 32px;
-  max-width: 620px;
 }
-#profile > h1 {
+div > h1 {
   font: var(--text-lg);
   color: var(--text-color-primary);
-  margin-bottom: 8px;
-}
-#profile > p {
-  font: var(--text-md);
-  color: var(--text-color-secondary);
 }
 
 #info {
