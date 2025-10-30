@@ -12,6 +12,13 @@ header {
   display: flex;
   gap: 32px;
 }
+
+#profile > img {
+  object-fit: cover;
+  height: 176px;
+  width: 176px;
+  border-radius: 50%;
+}
 div > h1 {
   font: var(--text-lg);
   color: var(--text-color-primary);

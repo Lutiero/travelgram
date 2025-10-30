@@ -1,0 +1,23 @@
+.footer-content {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-block: 24px;
+
+  & ul {
+    display: flex;
+    gap: 16px;
+    margin-right: 110px;
+
+    & li {
+      list-style: none;
+
+      & a {
+        text-decoration: none;
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

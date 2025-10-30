@@ -1,0 +1,17 @@
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+main > img {
+  width: calc(23% - 10px);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main > img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
